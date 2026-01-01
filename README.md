@@ -2,6 +2,10 @@
 
 An interactive web application designed to help users understand sorting algorithms through step-by-step visual animations.
 
+#### Demo:
+Uploading Sort Visualizer Demo.mp4…
+
+
 ## Features
 
 - **Sorting Algorithms**: Bubble Sort, Selection Sort, Insertion Sort, and Merge Sort.
