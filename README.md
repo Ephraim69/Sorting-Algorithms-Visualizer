@@ -3,7 +3,7 @@
 An interactive web application designed to help users understand sorting algorithms through step-by-step visual animations.
 
 #### Demo:
-Uploading Sort Visualizer Demo.mp4…
+https://github.com/user-attachments/assets/8af4bb13-b257-4948-a2ed-ae96ddee2540
 
 
 ## Features
